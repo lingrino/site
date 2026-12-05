@@ -2370,3 +2370,4 @@
 1796018337 https://www.youtube.com/watch?v=a1zDuOPkMSw
 1796070097 https://scottaaronson.blog/?p=10405
 1796421270 https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+1796498126 https://openai.com/index/joint-statement-recent-advances-cryptography/
