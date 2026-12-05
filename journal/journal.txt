@@ -2371,3 +2371,4 @@
 1796070097 https://scottaaronson.blog/?p=10405
 1796421270 https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
 1796498126 https://openai.com/index/joint-statement-recent-advances-cryptography/
+1796510525 https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/
