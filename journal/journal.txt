@@ -2373,3 +2373,4 @@
 1796498126 https://openai.com/index/joint-statement-recent-advances-cryptography/
 1796510525 https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/
 1796614176 https://www.dwarkesh.com/p/no-internal-external-gap
+1796664275 https://letterboxd.com/journal/further-adventures/
