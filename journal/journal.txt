@@ -2379,3 +2379,4 @@
 1797974247 https://brooker.co.za/blog/2026/12/08/incorrectness.html
 1797974788 https://lethain.com/eval-eng-perf-2026/
 1797976013 https://culturedcode.com/things/blog/2026/12/hi-there-mcp/
+1797976277 https://lethain.com/2026-in-review/
