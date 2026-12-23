@@ -2380,3 +2380,4 @@
 1797974788 https://lethain.com/eval-eng-perf-2026/
 1797976013 https://culturedcode.com/things/blog/2026/12/hi-there-mcp/
 1797976277 https://lethain.com/2026-in-review/
+1798015984 https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
