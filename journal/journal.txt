@@ -2384,3 +2384,4 @@
 1798054661 https://brandur.org/fragments/prompt-parent-paradox
 1798086607 https://openai.com/index/surprising-agent-behavior-in-eim1/
 1798087822 https://claude.dev/blog/rethinking-claude-code-best-practices/
+1798141600 https://www.claymath.org/news/millennium-prize-problems-update-2/
