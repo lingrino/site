@@ -2382,3 +2382,4 @@
 1797976277 https://lethain.com/2026-in-review/
 1798015984 https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
 1798054661 https://brandur.org/fragments/prompt-parent-paradox
+1798086607 https://openai.com/index/surprising-agent-behavior-in-eim1/
