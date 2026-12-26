@@ -2385,3 +2385,4 @@
 1798086607 https://openai.com/index/surprising-agent-behavior-in-eim1/
 1798087822 https://claude.dev/blog/rethinking-claude-code-best-practices/
 1798141600 https://www.claymath.org/news/millennium-prize-problems-update-2/
+1798255195 https://arslan.io/2026/12/25/embrace-the-suck/
